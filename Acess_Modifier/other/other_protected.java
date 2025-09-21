@@ -17,7 +17,7 @@ class other_sub extends index {
     public static void main(String[] args) {
         index i = new index();
        // System.out.println("Hello, " + i.mail); // This is not acessible 
-        //you access it through a reference of the superclass type.
+       //you access it through a reference of the superclass type.
         other_sub os = new other_sub();
         os.display();
         System.out.println(os.mail); // Accessible in subclass even in another package

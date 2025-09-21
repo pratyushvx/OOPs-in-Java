@@ -9,3 +9,10 @@ public class index {
         System.out.println("Passcode: " + obj.passcode); // Accessible in same class
     }
 }
+class index_sub extends index {
+    public void display() {
+        System.out.println("Hello, " + name); // Accessible in subclass - protected access modifier
+        System.out.println("Passcode: " + passcode); // Accessible in subclass - default access modifier
+    //Both the protected member name and the default member passcode are accessible in the subclass index_sub, because they are in the same package.
+    }
+}
